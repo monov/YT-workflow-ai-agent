@@ -1,0 +1,16 @@
+<configuration>
+    <!-- Root logger: only show WARN and above -->
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <!-- Console appender -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Optional: keep Koog logs quieter -->
+    <logger name="ai.koog" level="WARN"/>
+</configuration>
